@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T22:41:59.381Z",
+  "updatedAt": "2026-12-23T04:29:05.596Z",
   "operatorCounts": {
     "gp": 63,
     "circle": 27,
@@ -22,8 +22,8 @@
       "ussdCode": "*121*14#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/sms-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_sms_52sms_7d_18tk",
@@ -39,8 +39,8 @@
       "ussdCode": "*121*18#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/sms-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_minute_20m_1d_19tk",
@@ -56,8 +56,8 @@
       "ussdCode": "*121*019#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/20-minutes-tk-19",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_sms_110sms_3d_26tk",
@@ -73,8 +73,8 @@
       "ussdCode": "*121*026#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/sms-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_sms_100sms_7d_28tk",
@@ -90,8 +90,8 @@
       "ussdCode": "*121*28#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/sms-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_minute_45m_1d_29tk",
@@ -107,8 +107,8 @@
       "ussdCode": "*121*4402#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/45-minutes-tk-29-0",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_sms_105sms_30d_36tk",
@@ -124,8 +124,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages/entertainment",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_sms_115sms_7d_37tk",
@@ -141,8 +141,8 @@
       "ussdCode": "*121*36#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/sms-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_minute_60m_1d_39tk",
@@ -158,8 +158,8 @@
       "ussdCode": "*121*029#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/60-minutes-1-day",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_sms_215sms_3d_47tk",
@@ -175,8 +175,8 @@
       "ussdCode": "*121*46#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/sms-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_sms_210sms_7d_49tk",
@@ -192,8 +192,8 @@
       "ussdCode": "*121*049#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/sms-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_sms_215sms_7d_66tk",
@@ -209,8 +209,8 @@
       "ussdCode": "*121*66#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/sms-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_minute_100m_3d_68tk",
@@ -226,8 +226,8 @@
       "ussdCode": "*121*0068#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/90-minutes-tk-68-0",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_1gb_30d_77tk",
@@ -243,8 +243,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages/entertainment",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_sms_236sms_30d_82tk",
@@ -260,8 +260,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages/entertainment",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_sms_350sms_7d_86tk",
@@ -277,8 +277,8 @@
       "ussdCode": "*121*86#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/sms-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_sms_500sms_7d_93tk",
@@ -294,8 +294,8 @@
       "ussdCode": "*121*96#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/sms-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_3gb_3d_98tk",
@@ -311,8 +311,8 @@
       "ussdCode": "*121*3091#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/2-gb-tk-98-0",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_minute_145m_5d_99tk",
@@ -328,8 +328,8 @@
       "ussdCode": "*121*4406#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/145-minutes-tk-99",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_1gb_100m_7d_108tk",
@@ -345,8 +345,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages/bundle-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_sms_335sms_30d_111tk",
@@ -362,8 +362,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/play-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_7gb_3d_118tk",
@@ -379,8 +379,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_minute_160m_7d_119tk",
@@ -396,8 +396,8 @@
       "ussdCode": "*121*4403#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/160-minutes-tk-119",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_1gb_30d_132tk",
@@ -413,8 +413,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages/entertainment",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_4gb_7d_148tk",
@@ -430,8 +430,8 @@
       "ussdCode": "*121*3148#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/4-gb-148-taka",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_minute_250m_7d_158tk",
@@ -447,8 +447,8 @@
       "ussdCode": "*121*139#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/230-minutes-tk-158",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_5gb_100m_7d_169tk",
@@ -464,8 +464,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages/bundle-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_sms_500sms_30d_173tk",
@@ -481,8 +481,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages/entertainment",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_8gb_7d_179tk",
@@ -498,8 +498,8 @@
       "ussdCode": "*121*3179#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/10-gb-179-taka",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_minute_310m_7d_197tk",
@@ -515,8 +515,8 @@
       "ussdCode": "*121*158#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/300-minutes-tk-197",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_15gb_7d_198tk",
@@ -532,8 +532,8 @@
       "ussdCode": "*121*3286#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/15-gb-7-days",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_8gb_150m_7d_199tk",
@@ -549,8 +549,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages/bundle-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_30gb_7d_219tk",
@@ -566,8 +566,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_50gb_7d_249tk",
@@ -583,8 +583,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_20gb_200m_7d_258tk",
@@ -600,8 +600,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages/bundle-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_minute_300m_30d_259tk",
@@ -617,8 +617,8 @@
       "ussdCode": "*121*259#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/300-minutes-30-days",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_20gb_7d_267tk",
@@ -634,8 +634,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_2gb_350m_30d_299tk",
@@ -651,8 +651,8 @@
       "ussdCode": "*121*299#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/2-gb-350-minutes",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_5gb_30d_308tk",
@@ -668,8 +668,8 @@
       "ussdCode": "*121*3297#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/5-gb-308-taka",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_minute_425m_30d_319tk",
@@ -685,8 +685,8 @@
       "ussdCode": "*121*319#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/425-minutes-tk-319",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_8gb_150m_30d_398tk",
@@ -702,8 +702,8 @@
       "ussdCode": "*121*398#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/8-gb-150-minutes",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_10gb_30d_399tk",
@@ -719,8 +719,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_minute_640m_30d_419tk",
@@ -736,8 +736,8 @@
       "ussdCode": "*121*419#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/640-minutes-tk419",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_15gb_200m_30d_498tk",
@@ -753,8 +753,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages/bundle-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_20gb_30d_499tk",
@@ -770,8 +770,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_820m_500sms_30d_519tk",
@@ -787,8 +787,8 @@
       "ussdCode": "*121*519#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/all-one-minute-pack",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_minute_870m_30d_547tk",
@@ -804,8 +804,8 @@
       "ussdCode": "*121*547#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/870-min-30-days-547-tk",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_30gb_300m_30d_598tk",
@@ -821,8 +821,8 @@
       "ussdCode": "*121*598#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/30gb-300m",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_40gb_30d_599tk",
@@ -838,8 +838,8 @@
       "ussdCode": "*121*3619#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/30-gb-tk-599",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_1020m_1999sms_30d_639tk",
@@ -855,8 +855,8 @@
       "ussdCode": "*121*639#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/all-one-minute-pack",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_70gb_30d_698tk",
@@ -872,8 +872,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_30gb_500m_30d_699tk",
@@ -889,8 +889,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages/bundle-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_1165m_1999sms_30d_729tk",
@@ -906,8 +906,8 @@
       "ussdCode": "*121*729#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/all-one-minute-pack",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_100gb_30d_798tk",
@@ -923,8 +923,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_150gb_30d_898tk",
@@ -940,8 +940,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/internet-packages",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_60gb_1500m_30d_999tk",
@@ -957,8 +957,8 @@
       "ussdCode": "*121*999#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/60-gb-1500-minutes",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_25gb_3650d_1049tk",
@@ -974,8 +974,8 @@
       "ussdCode": "*121*3088#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/25gb-with-unlimited-validity",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_minute_1700m_30d_1069tk",
@@ -991,8 +991,8 @@
       "ussdCode": "*121*1069#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/1700-minutes-tk-1069",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_100gb_1600m_30d_1099tk",
@@ -1008,8 +1008,8 @@
       "ussdCode": "*121*1099#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/100-gb-1600-minutes",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_120gb_1800m_30d_1199tk",
@@ -1025,8 +1025,8 @@
       "ussdCode": "*121*1199#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/120-gb-1800-minutes",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_50gb_3650d_1649tk",
@@ -1042,8 +1042,8 @@
       "ussdCode": "*121*3318#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/50gb-with-unlimited-validity",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_internet_75gb_3650d_2149tk",
@@ -1059,8 +1059,8 @@
       "ussdCode": "*121*3319#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/75gb-with-unlimited-validity",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_combo_60gb_1200m_365d_2997tk",
@@ -1076,8 +1076,8 @@
       "ussdCode": "*121*2997#",
       "sourceUrl": "https://www.grameenphone.com/personal/plans-offers/offers/60-gb-1200-minutes",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "gp_sms_200sms_7d",
@@ -1212,8 +1212,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=watchpack",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_minute_1paisasectaxrate_5d_54tk",
@@ -1229,8 +1229,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=ratecutter",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_minute_100m_3d_65tk",
@@ -1246,8 +1246,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=rechargeoffers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_minute_100m_3d_69tk",
@@ -1263,8 +1263,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=voice",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_minute_125m_3d_79tk",
@@ -1280,8 +1280,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=voice",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_minute_1paisasectaxrate_7d_94tk",
@@ -1297,8 +1297,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=ratecutter",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_internet_3gb_3d_98tk",
@@ -1314,8 +1314,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=superdeal",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_minute_120m_5d_99tk",
@@ -1331,8 +1331,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=voice",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_internet_7gb_3d_108tk",
@@ -1348,8 +1348,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=rechargeoffers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_minute_150m_5d_109tk",
@@ -1365,8 +1365,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=voice",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_minute_150m_7d_119tk",
@@ -1382,8 +1382,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=voice",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_combo_1gb_40sms_30d_141tk",
@@ -1399,8 +1399,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=superdeal",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_minute_250m_7d_159tk",
@@ -1416,8 +1416,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=voice",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_minute_190m_30d_199tk",
@@ -1433,8 +1433,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=superdeal",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_minute_1paisasectaxrate_60d_204tk",
@@ -1450,8 +1450,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=ratecutter",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_minute_260m_30d_239tk",
@@ -1467,8 +1467,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=voice",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_minute_1paisasectaxrate_90d_304tk",
@@ -1484,8 +1484,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=ratecutter",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_combo_15gb_200m_30d_394tk",
@@ -1501,8 +1501,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=bundle",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_combo_30gb_400m_30d_594tk",
@@ -1518,8 +1518,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=bundle",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_combo_15gb_350m_30d_599tk",
@@ -1535,8 +1535,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=superdeal",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_combo_25gb_500m_30d_699tk",
@@ -1552,8 +1552,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=bundle",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_internet_100gb_30d_798tk",
@@ -1569,8 +1569,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=superdeal",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_combo_35gb_600m_30d_799tk",
@@ -1586,8 +1586,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=bundle",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_internet_4gb_1095d_894tk",
@@ -1603,8 +1603,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=bundle",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_minute_1500m_150d_989tk",
@@ -1620,8 +1620,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=voice",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_combo_75gb_1500m_30d_994tk",
@@ -1637,8 +1637,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=bundle",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_internet_6gb_1825d_1394tk",
@@ -1654,8 +1654,8 @@
       "ussdCode": "*123#",
       "sourceUrl": "https://www.robi.com.bd/en/offers?tab=bundle",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "circle_sms_300sms_15d",
@@ -1756,8 +1756,8 @@
       "ussdCode": "*121*29#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/voice",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_sms_65sms_3d_30tk",
@@ -1773,8 +1773,8 @@
       "ussdCode": "*121*2*8#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_sms_50sms_7d_33tk",
@@ -1790,8 +1790,8 @@
       "ussdCode": "*121*1033#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_sms_120sms_7d_45tk",
@@ -1807,8 +1807,8 @@
       "ussdCode": "*121*2*8#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_minute_99paisaminutewit_3d_48tk",
@@ -1824,8 +1824,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/call-rate",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_minute_banglalinkspecia_30d_48tk",
@@ -1841,8 +1841,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/call-rate",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_minute_75m_3d_49tk",
@@ -1858,8 +1858,8 @@
       "ussdCode": "*121*49#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/voice",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_2gb_3d_50tk",
@@ -1875,8 +1875,8 @@
       "ussdCode": "*121*1057#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_2gb_7d_60tk",
@@ -1892,8 +1892,8 @@
       "ussdCode": "*121*1044#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_30gb_3d_60tk",
@@ -1909,8 +1909,8 @@
       "ussdCode": "*121*1072#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_3gb_3d_60tk",
@@ -1926,8 +1926,8 @@
       "ussdCode": "*121*1072#",
       "sourceUrl": "https://www.banglalink.net/en/postpaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_3gb_3d_66tk",
@@ -1943,8 +1943,8 @@
       "ussdCode": "*121*66#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_sms_100sms_30d_66tk",
@@ -1960,8 +1960,8 @@
       "ussdCode": "*121*1040#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_minute_99paisaminwithtk_7d_94tk",
@@ -1977,8 +1977,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/call-rate",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_sms_130sms_30d_96tk",
@@ -1994,8 +1994,8 @@
       "ussdCode": "*121*1086#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_50mb_7d_96tk",
@@ -2011,8 +2011,8 @@
       "ussdCode": "*121*96#",
       "sourceUrl": "https://www.banglalink.net/en/postpaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_minute_125m_7d_97tk",
@@ -2028,8 +2028,8 @@
       "ussdCode": "*121*97#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/voice",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_2gb_3d_99tk",
@@ -2045,8 +2045,8 @@
       "ussdCode": "*121*99#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_4gb_30d_100tk",
@@ -2062,8 +2062,8 @@
       "ussdCode": "*121*1016#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_10gb_3d_119tk",
@@ -2079,8 +2079,8 @@
       "ussdCode": "*121*119#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_50mb_30d_146tk",
@@ -2096,8 +2096,8 @@
       "ussdCode": "*121*146#",
       "sourceUrl": "https://www.banglalink.net/en/postpaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_20gb_3d_149tk",
@@ -2113,8 +2113,8 @@
       "ussdCode": "*121*149#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_sms_150sms_30d_156tk",
@@ -2130,8 +2130,8 @@
       "ussdCode": "*121*1156#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_minute_250m_7d_157tk",
@@ -2147,8 +2147,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/voice",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_sms_500sms_30d_160tk",
@@ -2164,8 +2164,8 @@
       "ussdCode": "*121*2*8#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_minute_99paisaminwithtk_30d_188tk",
@@ -2181,8 +2181,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/call-rate",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_20gb_7d_199tk",
@@ -2198,8 +2198,8 @@
       "ussdCode": "*121*199#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_2gb_30d_200tk",
@@ -2215,8 +2215,8 @@
       "ussdCode": "*121*1015#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_minute_300m_30d_247tk",
@@ -2232,8 +2232,8 @@
       "ussdCode": "*121*247#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/voice",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_75gb_7d_249tk",
@@ -2249,8 +2249,8 @@
       "ussdCode": "*121*249#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_combo_20gb_250m_7d_298tk",
@@ -2266,8 +2266,8 @@
       "ussdCode": "*121*298#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_50mb_90d_306tk",
@@ -2283,8 +2283,8 @@
       "ussdCode": "*121*306#",
       "sourceUrl": "https://www.banglalink.net/en/postpaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_minute_99paisaminwithtk_60d_309tk",
@@ -2300,8 +2300,8 @@
       "ussdCode": "*121#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/call-rate",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_minute_500m_30d_347tk",
@@ -2317,8 +2317,8 @@
       "ussdCode": "*121*347#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/voice",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_minute_750m_30d_497tk",
@@ -2334,8 +2334,8 @@
       "ussdCode": "*121*497#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/voice",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_30gb_30d_498tk",
@@ -2351,8 +2351,8 @@
       "ussdCode": "*121*498#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_combo_30gb_250m_30d_548tk",
@@ -2368,8 +2368,8 @@
       "ussdCode": "*121*548#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_75gb_30d_698tk",
@@ -2385,8 +2385,8 @@
       "ussdCode": "*121*698#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_50mb_365d_706tk",
@@ -2402,8 +2402,8 @@
       "ussdCode": "*121*706#",
       "sourceUrl": "https://www.banglalink.net/en/postpaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_combo_75gb_500m_30d_748tk",
@@ -2419,8 +2419,8 @@
       "ussdCode": "*121*748#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_combo_76gb_500m_30d_748tk",
@@ -2436,8 +2436,8 @@
       "ussdCode": "*121*748#",
       "sourceUrl": "https://www.banglalink.net/en/postpaid/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_150gb_30d_898tk",
@@ -2453,8 +2453,8 @@
       "ussdCode": "*121*898#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_1000gb_30d_999tk",
@@ -2470,8 +2470,8 @@
       "ussdCode": "*121*999#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_combo_100gb_1500m_30d_1099tk",
@@ -2487,8 +2487,8 @@
       "ussdCode": "*121*1099#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_combo_151gb_1500m_30d_1099tk",
@@ -2504,8 +2504,8 @@
       "ussdCode": "*121*1099#",
       "sourceUrl": "https://www.banglalink.net/en/postpaid/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_internet_100gb_3650d_2748tk",
@@ -2521,8 +2521,8 @@
       "ussdCode": "*121*2748#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/internet",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_combo_240gb_3000m_365d_2999tk",
@@ -2538,8 +2538,8 @@
       "ussdCode": "*121*2999#",
       "sourceUrl": "https://www.banglalink.net/en/prepaid/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_combo_241gb_3000m_365d_2999tk",
@@ -2555,8 +2555,8 @@
       "ussdCode": "*121*2999#",
       "sourceUrl": "https://www.banglalink.net/en/postpaid/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "bl_sms_250sms_10d",
@@ -2657,8 +2657,8 @@
       "ussdCode": "*111#",
       "sourceUrl": "https://www.teletalk.com.bd/en/offer/special-offer/data-package",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_1gb_7d_9tk",
@@ -2674,8 +2674,8 @@
       "ussdCode": "*111*8#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_sms_96sms_5d_10tk",
@@ -2691,8 +2691,8 @@
       "ussdCode": "*111#",
       "sourceUrl": "https://www.teletalk.com.bd/en/offer/sms-bundle-offer",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_100mb_7d_11tk",
@@ -2708,8 +2708,8 @@
       "ussdCode": "*111*501#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_1gb_2d_13tk",
@@ -2725,8 +2725,8 @@
       "ussdCode": "*111*2024#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_minute_23m_3d_14tk",
@@ -2742,8 +2742,8 @@
       "ussdCode": "*111*14#",
       "sourceUrl": "https://www.teletalk.com.bd/en/offer/minute-bundle-offers/minute-bundle",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_1gb_1d_16tk",
@@ -2759,8 +2759,8 @@
       "ussdCode": "*111*800#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_500mb_7d_18tk",
@@ -2776,8 +2776,8 @@
       "ussdCode": "*111*717#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_1gb_3d_19tk",
@@ -2793,8 +2793,8 @@
       "ussdCode": "*111#",
       "sourceUrl": "https://www.teletalk.com.bd/en/offer/special-offer/data-package",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_1gb_7d_22tk",
@@ -2810,8 +2810,8 @@
       "ussdCode": "*111*534#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_100mb_30d_23tk",
@@ -2827,8 +2827,8 @@
       "ussdCode": "*111*716#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_50mb_25m_25sms_3d_25tk",
@@ -2844,8 +2844,8 @@
       "ussdCode": "*111#",
       "sourceUrl": "https://www.teletalk.com.bd/en/internet/agami-data-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_1gb_7d_26tk",
@@ -2861,8 +2861,8 @@
       "ussdCode": "*111*600#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_1gb_7d_27tk",
@@ -2878,8 +2878,8 @@
       "ussdCode": "*111*611#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_2gb_1d_28tk",
@@ -2895,8 +2895,8 @@
       "ussdCode": "*111*801#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_minute_53m_5d_32tk",
@@ -2912,8 +2912,8 @@
       "ussdCode": "*111*32#",
       "sourceUrl": "https://www.teletalk.com.bd/en/offer/minute-bundle-offers/minute-bundle",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_500mb_30d_37tk",
@@ -2929,8 +2929,8 @@
       "ussdCode": "*111*503#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_2152mb_7d_38tk",
@@ -2946,8 +2946,8 @@
       "ussdCode": "*111*736#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_2gb_7d_38tk",
@@ -2963,8 +2963,8 @@
       "ussdCode": "*111*736#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_1gb_25m_10sms_7d_39tk",
@@ -2980,8 +2980,8 @@
       "ussdCode": "*111*116#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_3230mb_3d_41tk",
@@ -2997,8 +2997,8 @@
       "ussdCode": "*111*802#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_3gb_3d_41tk",
@@ -3014,8 +3014,8 @@
       "ussdCode": "*111*802#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_2gb_7d_43tk",
@@ -3031,8 +3031,8 @@
       "ussdCode": "*111*38#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_3230mb_7d_46tk",
@@ -3048,8 +3048,8 @@
       "ussdCode": "*111*44#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_3gb_7d_46tk",
@@ -3065,8 +3065,8 @@
       "ussdCode": "*111*44#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_1gb_30d_51tk",
@@ -3082,8 +3082,8 @@
       "ussdCode": "*111*601#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_1gb_55m_50sms_7d_52tk",
@@ -3099,8 +3099,8 @@
       "ussdCode": "*111*102#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_1gb_30d_53tk",
@@ -3116,8 +3116,8 @@
       "ussdCode": "*111*612#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_4306mb_7d_55tk",
@@ -3133,8 +3133,8 @@
       "ussdCode": "*111*756#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_4gb_7d_55tk",
@@ -3150,8 +3150,8 @@
       "ussdCode": "*111*756#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_3gb_10d_55tk",
@@ -3167,8 +3167,8 @@
       "ussdCode": "*111#",
       "sourceUrl": "https://www.teletalk.com.bd/en/internet/agami-data-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_1gb_30d_56tk",
@@ -3184,8 +3184,8 @@
       "ussdCode": "*111*49#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_4gb_7d_63tk",
@@ -3201,8 +3201,8 @@
       "ussdCode": "*111*603#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_5382mb_7d_67tk",
@@ -3218,8 +3218,8 @@
       "ussdCode": "*111*764#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_5gb_7d_67tk",
@@ -3235,8 +3235,8 @@
       "ussdCode": "*111*764#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_4gb_7d_71tk",
@@ -3252,8 +3252,8 @@
       "ussdCode": "*111*614#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_2gb_30d_81tk",
@@ -3269,8 +3269,8 @@
       "ussdCode": "*111#",
       "sourceUrl": "https://www.teletalk.com.bd/en/internet/agami-data-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_minute_143m_7d_86tk",
@@ -3286,8 +3286,8 @@
       "ussdCode": "*111*86#",
       "sourceUrl": "https://www.teletalk.com.bd/en/offer/minute-bundle-offers/minute-bundle",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_2gb_30d_88tk",
@@ -3303,8 +3303,8 @@
       "ussdCode": "*111*93#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_2gb_30d_92tk",
@@ -3320,8 +3320,8 @@
       "ussdCode": "*111*602#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_2gb_30d_95tk",
@@ -3337,8 +3337,8 @@
       "ussdCode": "*111*613#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_1229mb_150m_120sms_7d_100tk",
@@ -3354,8 +3354,8 @@
       "ussdCode": "*111*123#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_5gb_100m_100sms_30d_100tk",
@@ -3371,8 +3371,8 @@
       "ussdCode": "*111#",
       "sourceUrl": "https://www.teletalk.com.bd/en/internet/agami-data-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_10gb_7d_102tk",
@@ -3388,8 +3388,8 @@
       "ussdCode": "*111*97#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_1229mb_150m_120sms_30d_106tk",
@@ -3405,8 +3405,8 @@
       "ussdCode": "*111*103#",
       "sourceUrl": "https://www.teletalk.com.bd/en/offer/combo-package",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_3gb_30d_131tk",
@@ -3422,8 +3422,8 @@
       "ussdCode": "*111*531#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_16146mb_7d_136tk",
@@ -3439,8 +3439,8 @@
       "ussdCode": "*111*551#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_15gb_7d_136tk",
@@ -3456,8 +3456,8 @@
       "ussdCode": "*111*551#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_10gb_15d_156tk",
@@ -3473,8 +3473,8 @@
       "ussdCode": "*111#",
       "sourceUrl": "https://www.teletalk.com.bd/en/offer/special-offer/data-package",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_4gb_30d_166tk",
@@ -3490,8 +3490,8 @@
       "ussdCode": "*111*776#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_5gb_250m_50sms_7d_167tk",
@@ -3507,8 +3507,8 @@
       "ussdCode": "*111*126#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_10gb_30d_177tk",
@@ -3524,8 +3524,8 @@
       "ussdCode": "*111#",
       "sourceUrl": "https://www.teletalk.com.bd/en/internet/agami-data-packs",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_5gb_30d_191tk",
@@ -3541,8 +3541,8 @@
       "ussdCode": "*111*532#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_10gb_30d_202tk",
@@ -3558,8 +3558,8 @@
       "ussdCode": "*111*610#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_5gb_250m_300sms_30d_208tk",
@@ -3575,8 +3575,8 @@
       "ussdCode": "*111*104#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_10gb_30d_212tk",
@@ -3592,8 +3592,8 @@
       "ussdCode": "*111*616#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_10gb_100m_50sms_30d_218tk",
@@ -3609,8 +3609,8 @@
       "ussdCode": "*111*107#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_10gb_30d_226tk",
@@ -3626,8 +3626,8 @@
       "ussdCode": "*111*550#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_2gb_350m_20sms_7d_226tk",
@@ -3643,8 +3643,8 @@
       "ussdCode": "*111*132#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_2gb_350m_20sms_30d_234tk",
@@ -3660,8 +3660,8 @@
       "ussdCode": "*111*108#",
       "sourceUrl": "https://www.teletalk.com.bd/en/offer/combo-package",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_15gb_30d_259tk",
@@ -3677,8 +3677,8 @@
       "ussdCode": "*111*777#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_25gb_3650d_271tk",
@@ -3694,8 +3694,8 @@
       "ussdCode": "*111*309#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_30gb_30d_284tk",
@@ -3711,8 +3711,8 @@
       "ussdCode": "*111*299#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_1gb_30d_284tk",
@@ -3728,8 +3728,8 @@
       "ussdCode": "*111*299#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_minute_477m_30d_287tk",
@@ -3745,8 +3745,8 @@
       "ussdCode": "*111*287#",
       "sourceUrl": "https://www.teletalk.com.bd/en/offer/minute-bundle-offers/minute-bundle",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_5gb_450m_50sms_7d_298tk",
@@ -3762,8 +3762,8 @@
       "ussdCode": "*111*136#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_30gb_30d_299tk",
@@ -3779,8 +3779,8 @@
       "ussdCode": "*111*299#",
       "sourceUrl": "https://www.teletalk.com.bd/en/bundles",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_10gb_350m_100sms_30d_312tk",
@@ -3796,8 +3796,8 @@
       "ussdCode": "*111*105#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_30gb_30d_359tk",
@@ -3813,8 +3813,8 @@
       "ussdCode": "*111*344#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_12gb_500m_350sms_30d_416tk",
@@ -3830,8 +3830,8 @@
       "ussdCode": "*111*110#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_45gb_30d_419tk",
@@ -3847,8 +3847,8 @@
       "ussdCode": "*111*445#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_50gb_3650d_563tk",
@@ -3864,8 +3864,8 @@
       "ussdCode": "*111*599#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_35gb_800m_100sms_30d_572tk",
@@ -3881,8 +3881,8 @@
       "ussdCode": "*111*111#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_combo_50gb_1000m_30d_648tk",
@@ -3898,8 +3898,8 @@
       "ussdCode": "*111*113#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_internet_75gb_3650d_751tk",
@@ -3915,8 +3915,8 @@
       "ussdCode": "*111*799#",
       "sourceUrl": "https://www.teletalk.com.bd/en/Internet-offers",
       "active": true,
-      "lastSeenAt": "2026-12-22T22:41:59.381Z",
-      "lastVerifiedAt": "2026-12-22T22:41:59.381Z"
+      "lastSeenAt": "2026-12-23T04:29:05.596Z",
+      "lastVerifiedAt": "2026-12-23T04:29:05.596Z"
     },
     {
       "id": "teletalk_sms_500sms_30d",
